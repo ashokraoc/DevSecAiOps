@@ -468,8 +468,6 @@ Can you identify any files or folders in your current directory?‘
 #### - Directories will be shown in Blue color
 #### - Files will be shown in white color
 
-Example: files & Directory
-
 ✪ Hidden Files
 Sometimes, Linux hides certain files and directories from normal view.
 To display them, use:
@@ -485,18 +483,7 @@ ls -a → Shows all files, including hidden ones
 💡 In Linux, files and directories that start with a dot ( ) are hidden by default,
 .
 
-you can observe in the provided screenshot and can try on your terminal for
-
- 
-
-```text
-e Practice i)
-> 1s # list directories
-Is -a = Shows all files, including hidden ones
-9 In Linux, files and directories that start with a dot ( . ) are hidden by default,
-```
-
-better understanding
+you can observe in the provided screenshot and can try on your terminal for better understanding
 Examples:
 
 .bashrc
