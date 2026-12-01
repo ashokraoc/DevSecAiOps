@@ -685,17 +685,17 @@ touch file1.txt file2.txt file3.txt
 ● Practice    👊🏼
 Create a file inside your practice directory:
 
-# enter the practice directory you created
+#### enter the practice directory you created
 ```bash
 cd Linux_Practice
 ```
 
-# create a file
+#### create a file
 ```bash
 touch notes.txt
 ```
 
-# check if the file was created
+#### check if the file was created
 ```bash
 ls
 ```
