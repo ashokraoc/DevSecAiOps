@@ -502,9 +502,9 @@ Can you find any files or directories that were not visible when you used ls ?
 
 ---
 
-# Page 11
+# Page 8
 
-## 4. Moving Around ( cd )
+## 1. Moving Around ( cd )
 You can now see the files and folders in your current location.
 But how do you enter one of those folders?
 Linux provides the cd command for this.
@@ -543,14 +543,14 @@ Go to your Home directory:
 cd ~
 ```
 
-● Practice         👊🏼
+● Practice 👊🏼
 1. Run:
 
 ```bash
 cd Documents
 ```
 ```bash
-pwd           # print working Directory
+pwd # print working Directory
 ```
 
 Did your location change?
@@ -575,9 +575,9 @@ e Practice «
 
 ---
 
-## Page 13
+## Page 9
 
-### 5. Creating Folders ( mkdir )
+### 1. Creating Folders ( mkdir )
 Until now, I have worked with directories that already exist.
 To make a new directory, I can use the following command:
 Linux provides the mkdir command for this.
@@ -619,7 +619,7 @@ e Practice
 
 ---
 
-## Page 14
+## Page 10
 
 Now check if it was created:
 
@@ -670,7 +670,7 @@ Create a script file:
 
 ---
 
-## Page 15
+## Page 11
 
 ```bash
 touch script.sh
@@ -726,7 +726,7 @@ Basic form: `echo "message"`
 
 ---
 
-## Page 16
+## Page 12
 
 Common Examples               🎯
 Display a message:
@@ -764,13 +764,13 @@ echo "add more content" >> notes.txt
 
 ---
 
-## Page 17
+## Page 13
 
 echo "Practicing terminal commands" > notes.txt
 
 In the next section, we'll learn how to view the contents of the file.
 
-### 8. Reading Files ( cat )
+### 1. Reading Files ( cat )
 So far, you've learned how to create files.
 But how do you view what's inside them?
 Linux provides the cat command for this.
@@ -796,7 +796,7 @@ View multiple files:
 cat file1.txt file2.txt
 ```
 
-● Practice       👊🏼
+● Practice 👊🏼
 First, create a file:
 
  
@@ -811,7 +811,7 @@ cat file1.txt file2.txt
 
 ---
 
-## Page 18
+## Page 14
 
 # create a file
 ```bash
@@ -855,7 +855,7 @@ ls
 
 ---
 
-## Page 19
+## Page 15
 
 Verify that it was deleted:
 
@@ -891,7 +891,7 @@ rm -r folder_1
 
 ---
 
-## Page 20
+## Page 16
 
 ```bash
 rm notes.txt
@@ -939,7 +939,7 @@ Can you still see TestFolder?
 
 ---
 
-## Page 21
+## Page 17
 
 ## 10. Copying Files & Directories ( cp )
 
@@ -984,7 +984,7 @@ Common Examples 🎯
 
 ---
 
-## Page 22
+## Page 18
 
 Copy a file:
 
@@ -1011,7 +1011,7 @@ Can you see both notes.txt and backup.txt?
 
 ---
 
-## Page 23
+## Page 19
 
 ### 11. Moving & Renaming ( mv )
 Sometimes you may want to move a file to another location or simply rename it.
@@ -1072,7 +1072,7 @@ ls
 ```
 ---
 
-## Page 24
+## Page 20
 
 Move a directory:
 
@@ -1128,7 +1128,7 @@ e Practice «jj
 
 ---
 
-## Page 25
+## Page 21
 
 ### 11. Delete notes.txt.   [ Hint- rm -f ] (-f for forcefully removing something.)
 
@@ -1181,7 +1181,7 @@ The an Command stands for Manual.
 
 ---
 
-## Page 26
+## Page 22
 
 Common Examples                     🎯
 View the manual for ls :
@@ -1230,7 +1230,7 @@ Can you find what px stands for?
 
 ---
 
-## Page 27
+## Page 23
 
 Alternates of ( man )   🤔 hein ?
 You may ask “why we need alternates of man as it gives very good detailing of a
@@ -1268,7 +1268,7 @@ Backup Desktop/
 
 ---
 
-## Page 28
+## Page 24
 
 Linux provides the clear command to clean the terminal screen.
 
@@ -1301,7 +1301,7 @@ e Practice
 
 ---
 
-## Page 29
+## Page 25
 
 Have you ever forgotten a command you typed a few minutes ago?
 Linux keeps a record of previously used commands.
@@ -1344,7 +1344,7 @@ e Practice ))
 
 ---
 
-## Page 30
+## Page 26
 
 ### 15. Finding Files ( find )
 As your data becomes larger, it becomes harder to remember where every file is
@@ -1384,7 +1384,7 @@ The first word, ‘inc, is simply the command we're using.
 
 ---
 
-## Page 31
+## Page 27
 
 So in our find command:
 
@@ -1430,7 +1430,7 @@ e Practice #))
 
 ---
 
-## Page 32
+## Page 28
 
 # search for your own created file
 ```bash
@@ -1465,7 +1465,7 @@ Create a file somewhere and try finding it... its quite fun right?
 
 ---
 
-## Page 33
+## Page 29
 
 Reading a large file this way can quickly become frustrating.
 That's where the less command comes in.
@@ -1481,7 +1481,7 @@ $ less .bashre
 
 ---
 
-## Page 34
+## Page 30
 
 Like this.
 
@@ -1527,7 +1527,7 @@ e Practice
 
 ---
 
-## Page 35
+## Page 31
 
 But what if you want to actually write or edit something inside a file?   🤔
 Linux provides a simple text editor called nano .
@@ -1550,7 +1550,7 @@ Exit K Read File il Replace Paste WB Justify J Go To Line
 
 ---
 
-## Page 36
+## Page 32
 
 Unlike cat or less , you can actually edit the file here.
 
@@ -1583,7 +1583,7 @@ Save modified buffer?
 
 ---
 
-## Page 37
+## Page 33
 
 💡 Don't worry if this feels confusing at first. After using Nano a few times, it
 becomes very easy 😄
@@ -1629,7 +1629,7 @@ e Practice i)
 
 ---
 
-## Page 38
+## Page 34
 
 4. Windows and Linux are different operating systems.
 5. Many server environments run on Linux.
@@ -1661,7 +1661,7 @@ Instead of showing the entire file, only displayed the lines containing the
 
 ---
 
-## Page 39
+## Page 35
 
 That's what makes it so useful.
 
@@ -1702,7 +1702,7 @@ e Practice i)
 
 ---
 
-## Page 40
+## Page 36
 
 Add around 12–15 lines of text (anything you like) and save the file.
 Now read the entire file:
@@ -1745,7 +1745,7 @@ Add around 12-15 lines of text (anything you like) and save the file.
 
 ---
 
-## Page 41
+## Page 37
 
 That's where the head command comes in          😎
 
@@ -1788,7 +1788,7 @@ You can use the -; option to choose how many lines you want to see.
 
 ---
 
-## Page 42
+## Page 38
 
 This will display the first 9 lines.
 Think of -n as telling Linux:
@@ -1834,7 +1834,7 @@ e Practice (i)
 
 ---
 
-## Page 43
+## Page 39
 
 Notice the difference?     😎
 Instead of showing the first 10 lines, Linux displayed the last 10 lines of the file.
@@ -1870,7 +1870,7 @@ $ tail -n 5 practice.txt
 
 ---
 
-## Page 44
+## Page 40
 
 The -n option stands for Number and lets you choose how many lines to display.
 
@@ -1925,7 +1925,7 @@ e Practice @)
 
 ---
 
-## Page 45
+## Page 41
 
 ### 21. Counting Text ( wc )
 Sometimes you may want to know:
@@ -1964,7 +1964,7 @@ The we command stands for Word Count.
 
 ---
 
-## Page 46
+## Page 42
 
 💡     -l   stands for Lines.
 
